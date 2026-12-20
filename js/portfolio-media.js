@@ -1,10 +1,126 @@
 (function () {
   window.PORTFOLIO_MEDIA = {
   "hero": {
-    "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD0338_nvykpt",
+    "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1800/GOLD3626_drnujv",
     "alt": "GoldMonkVisuals sports portfolio hero image"
   },
   "sports": [
+    {
+      "name": "Combat Sports",
+      "slug": "combat-sports",
+      "sections": [
+        {
+          "title": "Combat Sports",
+          "slug": "combat-sports-combat-sports",
+          "images": [
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD3626_drnujv",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD3970_rc0dqv",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4021_brgmoa",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4061_rolynq",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4243_tjxnlc",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4253_jyocyr",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4313_gu8fjj",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4384_pgdzcf",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4589_njsaux",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4744_ajzl7y",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4849_ynt5ii",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4987_pmevyo",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5155_w1bnnw",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5174_wbpdsw",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5413_lwmgnz",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5731_z6qajb",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5794_ggvqoc",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5813_y3lz6e",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6058_h2bujq",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6371_rk3rnp",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6398_yxmp1y",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6473_hyuehv",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6639_kegzdd",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6689_yonenx",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6848_h34y2o",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            },
+            {
+              "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6959_kpfw14",
+              "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Cricket",
       "slug": "cricket",
@@ -901,6 +1017,117 @@
     }
   ],
   "sections": [
+    {
+      "title": "Combat Sports",
+      "slug": "combat-sports-combat-sports",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD3626_drnujv",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD3970_rc0dqv",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4021_brgmoa",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4061_rolynq",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4243_tjxnlc",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4253_jyocyr",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4313_gu8fjj",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4384_pgdzcf",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4589_njsaux",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4744_ajzl7y",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4849_ynt5ii",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD4987_pmevyo",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5155_w1bnnw",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5174_wbpdsw",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5413_lwmgnz",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5731_z6qajb",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5794_ggvqoc",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD5813_y3lz6e",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6058_h2bujq",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6371_rk3rnp",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6398_yxmp1y",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6473_hyuehv",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6639_kegzdd",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6689_yonenx",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6848_h34y2o",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        },
+        {
+          "src": "https://res.cloudinary.com/dtjbyme7m/image/upload/f_auto,q_auto,w_1600/GOLD6959_kpfw14",
+          "alt": "GoldMonkVisuals combat sports photograph from Combat Sports"
+        }
+      ],
+      "sport": "Combat Sports"
+    },
     {
       "title": "Corporate Cricket",
       "slug": "cricket-corporate-cricket",
